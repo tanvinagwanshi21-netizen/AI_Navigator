@@ -1,0 +1,528 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | AI Career Navigator</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+          href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="dashboard-body">
+
+    <!-- SIDEBAR -->
+    <aside class="dashboard-sidebar" id="sidebar">
+
+        <div class="sidebar-brand">
+            <span class="sidebar-brand-icon">AI</span>
+            <span>Career Navigator</span>
+        </div>
+
+        <div class="sidebar-menu">
+
+            <p class="sidebar-heading">WORKSPACE</p>
+
+            <a href="dashboard.html" class="sidebar-link active">
+                <i class="bi bi-grid"></i>
+                <span>Dashboard</span>
+            </a>
+
+            <a href="roadmap.html" class="sidebar-link">
+                <i class="bi bi-signpost-2"></i>
+                <span>Career Roadmap</span>
+            </a>
+
+            <a href="job-analyzer.html" class="sidebar-link">
+                <i class="bi bi-search"></i>
+                <span>Job Analyzer</span>
+            </a>
+
+            <a href="resume-builder.html" class="sidebar-link">
+                <i class="bi bi-file-earmark-person"></i>
+                <span>Resume Builder</span>
+            </a>
+
+            <p class="sidebar-heading">LEARNING</p>
+
+            <a href="dsa-tracker.html" class="sidebar-link">
+                <i class="bi bi-code-slash"></i>
+                <span>DSA Tracker</span>
+            </a>
+
+            <a href="subject-tracker.html" class="sidebar-link">
+                <i class="bi bi-journal-bookmark"></i>
+                <span>Subject Tracker</span>
+            </a>
+
+            <a href="interview-prep.html" class="sidebar-link">
+                <i class="bi bi-person-video3"></i>
+                <span>Interview Prep</span>
+            </a>
+
+            <p class="sidebar-heading">AI TOOLS</p>
+
+            <a href="ai-assistant.html" class="sidebar-link">
+                <i class="bi bi-stars"></i>
+                <span>AI Assistant</span>
+            </a>
+
+            <a href="profile.html" class="sidebar-link">
+                <i class="bi bi-person-circle"></i>
+                <span>My Profile</span>
+            </a>
+
+        </div>
+
+        <div class="sidebar-bottom">
+
+            <button class="sidebar-link logout-link" id="logoutButton">
+                <i class="bi bi-box-arrow-right"></i>
+                <span>Logout</span>
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="dashboard-main">
+
+        <!-- TOP NAVBAR -->
+        <nav class="dashboard-topbar">
+
+            <button class="sidebar-toggle" id="sidebarToggle">
+                <i class="bi bi-list"></i>
+            </button>
+
+            <div class="topbar-title">
+                <span>Student Workspace</span>
+            </div>
+
+            <div class="topbar-user">
+
+                <div class="topbar-avatar">
+                    <i class="bi bi-person"></i>
+                </div>
+
+                <div>
+                    <span class="topbar-user-name" id="userName">
+                        Student
+                    </span>
+
+                    <small>Student Account</small>
+                </div>
+
+            </div>
+
+        </nav>
+
+
+        <!-- DASHBOARD CONTENT -->
+        <section class="dashboard-content">
+
+            <!-- WELCOME -->
+            <div class="dashboard-welcome">
+
+                <div>
+                    <p class="welcome-label">YOUR PERSONAL WORKSPACE</p>
+
+                    <h1>
+                        Welcome back,
+                        <span id="welcomeName">Student</span>!
+                    </h1>
+
+                    <p class="welcome-description">
+                        Keep learning, keep building and move closer
+                        to your dream career.
+                    </p>
+                </div>
+
+                <div class="welcome-decoration">
+                    <i class="bi bi-rocket-takeoff"></i>
+                </div>
+
+            </div>
+
+
+            <!-- CAREER GOAL -->
+            <div class="career-goal-card">
+
+                <div class="career-goal-icon">
+                    <i class="bi bi-bullseye"></i>
+                </div>
+
+                <div class="career-goal-text">
+
+                    <p>YOUR CURRENT CAREER GOAL</p>
+
+                    <h3 id="careerGoal">
+                        Software Developer
+                    </h3>
+
+                    <span>
+                        Stay consistent with your learning journey.
+                    </span>
+
+                </div>
+
+                <a href="roadmap.html" class="goal-button">
+                    View Roadmap
+                    <i class="bi bi-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <!-- STATISTICS -->
+            <div class="dashboard-stats">
+
+                <div class="stat-card">
+
+                    <div class="stat-icon stat-icon-green">
+                        <i class="bi bi-book"></i>
+                    </div>
+
+                    <div>
+                        <p>Learning Progress</p>
+                        <h3 id="learningProgress">0%</h3>
+                        <span>Overall progress</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon stat-icon-red">
+                        <i class="bi bi-code-slash"></i>
+                    </div>
+
+                    <div>
+                        <p>DSA Questions</p>
+                        <h3 id="dsaCount">0</h3>
+                        <span>Questions solved</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon stat-icon-cream">
+                        <i class="bi bi-journal-check"></i>
+                    </div>
+
+                    <div>
+                        <p>Subjects</p>
+                        <h3 id="subjectCount">0</h3>
+                        <span>Subjects tracked</span>
+                    </div>
+
+                </div>
+
+
+                <div class="stat-card">
+
+                    <div class="stat-icon stat-icon-green">
+                        <i class="bi bi-briefcase"></i>
+                    </div>
+
+                    <div>
+                        <p>Career Readiness</p>
+                        <h3 id="readinessScore">0%</h3>
+                        <span>Readiness score</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- TWO COLUMN SECTION -->
+            <div class="dashboard-grid">
+
+
+                <!-- LEARNING SECTION -->
+                <div class="dashboard-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <h3>Learning Overview</h3>
+                            <p>Monitor your technical learning.</p>
+                        </div>
+
+                        <a href="subject-tracker.html">
+                            View All
+                        </a>
+
+                    </div>
+
+
+                    <div class="learning-item">
+
+                        <div class="learning-item-heading">
+                            <span>Data Structures & Algorithms</span>
+                            <span>35%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar learning-progress-1"
+                                 style="width:35%">
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="learning-item">
+
+                        <div class="learning-item-heading">
+                            <span>Web Development</span>
+                            <span>60%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar learning-progress-2"
+                                 style="width:60%">
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="learning-item">
+
+                        <div class="learning-item-heading">
+                            <span>Database Management</span>
+                            <span>45%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar learning-progress-3"
+                                 style="width:45%">
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="learning-item">
+
+                        <div class="learning-item-heading">
+                            <span>Cloud Computing</span>
+                            <span>20%</span>
+                        </div>
+
+                        <div class="progress">
+                            <div class="progress-bar learning-progress-4"
+                                 style="width:20%">
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- QUICK ACTIONS -->
+                <div class="dashboard-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <h3>Quick Actions</h3>
+                            <p>Continue your career preparation.</p>
+                        </div>
+
+                    </div>
+
+
+                    <a href="job-analyzer.html" class="quick-action">
+
+                        <div class="quick-action-icon">
+                            <i class="bi bi-search"></i>
+                        </div>
+
+                        <div>
+                            <h5>Analyze Job</h5>
+                            <p>Find skills required for a job.</p>
+                        </div>
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+
+                    <a href="resume-builder.html" class="quick-action">
+
+                        <div class="quick-action-icon">
+                            <i class="bi bi-file-earmark-text"></i>
+                        </div>
+
+                        <div>
+                            <h5>Build Resume</h5>
+                            <p>Prepare your professional resume.</p>
+                        </div>
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+
+                    <a href="interview-prep.html" class="quick-action">
+
+                        <div class="quick-action-icon">
+                            <i class="bi bi-chat-dots"></i>
+                        </div>
+
+                        <div>
+                            <h5>Practice Interview</h5>
+                            <p>Prepare for technical interviews.</p>
+                        </div>
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+
+                    <a href="ai-assistant.html" class="quick-action">
+
+                        <div class="quick-action-icon">
+                            <i class="bi bi-stars"></i>
+                        </div>
+
+                        <div>
+                            <h5>Ask AI Assistant</h5>
+                            <p>Get help with your learning.</p>
+                        </div>
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- BOTTOM SECTION -->
+            <div class="dashboard-grid bottom-grid">
+
+
+                <!-- TASKS -->
+                <div class="dashboard-panel">
+
+                    <div class="panel-header">
+
+                        <div>
+                            <h3>Today's Focus</h3>
+                            <p>Build a productive learning habit.</p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="focus-task">
+
+                        <input type="checkbox" id="task1">
+
+                        <label for="task1">
+                            Solve 2 DSA problems
+                        </label>
+
+                    </div>
+
+
+                    <div class="focus-task">
+
+                        <input type="checkbox" id="task2">
+
+                        <label for="task2">
+                            Learn one new web development concept
+                        </label>
+
+                    </div>
+
+
+                    <div class="focus-task">
+
+                        <input type="checkbox" id="task3">
+
+                        <label for="task3">
+                            Revise DBMS notes
+                        </label>
+
+                    </div>
+
+
+                    <div class="focus-task">
+
+                        <input type="checkbox" id="task4">
+
+                        <label for="task4">
+                            Practice interview questions
+                        </label>
+
+                    </div>
+
+                </div>
+
+
+                <!-- AI RECOMMENDATION -->
+                <div class="dashboard-panel ai-recommendation">
+
+                    <div class="ai-recommendation-icon">
+                        <i class="bi bi-stars"></i>
+                    </div>
+
+                    <h3>AI Career Recommendation</h3>
+
+                    <p>
+                        Your personalized career recommendations
+                        will appear here based on your skills,
+                        learning activity and selected career goal.
+                    </p>
+
+                    <a href="ai-assistant.html"
+                       class="ai-recommendation-button">
+                        Explore AI Assistant
+                        <i class="bi bi-arrow-right"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+
+            <!-- FOOTER -->
+            <footer class="dashboard-footer">
+
+                <p>
+                    AI Career Navigator |
+                    Build your skills. Shape your future.
+                </p>
+
+            </footer>
+
+        </section>
+
+    </main>
+
+
+    <script src="js/dashboard.js"></script>
+
+</body>
+</html>

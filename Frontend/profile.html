@@ -1,0 +1,354 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile & Settings | AI Career Navigator</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="profile-body">
+
+<div class="profile-layout">
+
+    <!-- SIDEBAR -->
+    <aside class="profile-sidebar" id="sidebar">
+
+        <div class="profile-brand">
+            <i class="bi bi-compass-fill"></i>
+            Career Navigator
+        </div>
+
+        <div class="profile-menu-label">MENU</div>
+
+        <nav class="profile-nav">
+
+            <a href="dashboard.html" class="profile-nav-link">
+                <i class="bi bi-grid"></i> Dashboard
+            </a>
+
+            <a href="roadmap.html" class="profile-nav-link">
+                <i class="bi bi-signpost-2"></i> Career Roadmap
+            </a>
+
+            <a href="job-analyzer.html" class="profile-nav-link">
+                <i class="bi bi-search"></i> Job Analyzer
+            </a>
+
+            <a href="resume-builder.html" class="profile-nav-link">
+                <i class="bi bi-file-earmark-person"></i> Resume Builder
+            </a>
+
+            <a href="dsa-tracker.html" class="profile-nav-link">
+                <i class="bi bi-code-slash"></i> DSA Tracker
+            </a>
+
+            <a href="subject-tracker.html" class="profile-nav-link">
+                <i class="bi bi-journal-bookmark"></i> Subject Tracker
+            </a>
+
+            <a href="interview-prep.html" class="profile-nav-link">
+                <i class="bi bi-chat-square-dots"></i> Interview Prep
+            </a>
+
+            <a href="ai-assistant.html" class="profile-nav-link">
+                <i class="bi bi-robot"></i> AI Assistant
+            </a>
+
+            <a href="profile.html" class="profile-nav-link active">
+                <i class="bi bi-person-circle"></i> Profile
+            </a>
+
+        </nav>
+
+        <div class="profile-sidebar-bottom">
+
+            <button class="profile-logout" id="logoutButton">
+                <i class="bi bi-box-arrow-left"></i> Logout
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- MAIN -->
+    <main class="profile-main">
+
+        <header class="profile-topbar">
+
+            <button id="sidebarToggle" class="profile-menu-btn">
+                <i class="bi bi-list"></i>
+            </button>
+
+            <div>
+                <span class="profile-topbar-small">ACCOUNT MANAGEMENT</span>
+                <h6 class="mb-0">Profile & Settings</h6>
+            </div>
+
+            <div class="profile-topbar-user">
+                <i class="bi bi-person-circle"></i>
+                <span id="topbarUserName">Student</span>
+            </div>
+
+        </header>
+
+        <section class="profile-content">
+
+            <div class="profile-heading">
+                <span class="profile-eyebrow">YOUR PERSONAL SPACE</span>
+                <h1>Profile & Settings</h1>
+                <p>Manage your personal information and career preferences.</p>
+            </div>
+
+            <!-- PROFILE HEADER CARD -->
+            <div class="profile-overview-card">
+
+                <div class="profile-avatar" id="profileAvatar">
+                    <i class="bi bi-person-fill"></i>
+                </div>
+
+                <div class="profile-overview-details">
+
+                    <h2 id="overviewName">Student</h2>
+
+                    <p id="overviewEmail">student@example.com</p>
+
+                    <span class="profile-account-badge">
+                        <i class="bi bi-mortarboard"></i>
+                        Student Account
+                    </span>
+
+                </div>
+
+                <div class="profile-overview-icon">
+                    <i class="bi bi-person-check"></i>
+                </div>
+
+            </div>
+
+            <!-- PROFILE FORM -->
+            <div class="profile-section-card">
+
+                <div class="profile-section-header">
+                    <div>
+                        <h5><i class="bi bi-person-lines-fill"></i> Personal Information</h5>
+                        <p>Update your basic personal and educational information.</p>
+                    </div>
+                </div>
+
+                <form id="profileForm">
+
+                    <div class="profile-form-grid">
+
+                        <div class="profile-form-group">
+                            <label for="fullName">Full Name</label>
+                            <input type="text" id="fullName" class="form-control"
+                                   placeholder="Enter your name" required>
+                        </div>
+
+                        <div class="profile-form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control"
+                                   placeholder="Enter your email" required>
+                        </div>
+
+                        <div class="profile-form-group">
+                            <label for="education">Education</label>
+                            <input type="text" id="education" class="form-control"
+                                   placeholder="e.g. MCA">
+                        </div>
+
+                        <div class="profile-form-group">
+                            <label for="college">College / University</label>
+                            <input type="text" id="college" class="form-control"
+                                   placeholder="Enter college name">
+                        </div>
+
+                        <div class="profile-form-group">
+                            <label for="location">Location</label>
+                            <input type="text" id="location" class="form-control"
+                                   placeholder="City">
+                        </div>
+
+                        <div class="profile-form-group">
+                            <label for="linkedin">LinkedIn Profile</label>
+                            <input type="url" id="linkedin" class="form-control"
+                                   placeholder="https://linkedin.com/in/...">
+                        </div>
+
+                    </div>
+
+                    <div class="profile-form-group profile-bio-group">
+                        <label for="bio">About Me</label>
+                        <textarea id="bio" class="form-control" rows="4"
+                                  placeholder="Write a short description about yourself, your interests and your goals..."></textarea>
+                    </div>
+
+                    <div id="profileMessage" class="profile-message"></div>
+
+                    <button type="submit" class="btn profile-save-btn">
+                        <i class="bi bi-check2-circle"></i>
+                        Save Personal Information
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- CAREER PREFERENCES -->
+            <div class="profile-section-card">
+
+                <div class="profile-section-header">
+                    <div>
+                        <h5><i class="bi bi-briefcase"></i> Career Preferences</h5>
+                        <p>Tell us what kind of career you want to pursue.</p>
+                    </div>
+                </div>
+
+                <form id="careerForm">
+
+                    <div class="profile-form-grid">
+
+                        <div class="profile-form-group">
+                            <label for="targetRole">Target Job Role</label>
+                            <input type="text" id="targetRole" class="form-control"
+                                   placeholder="e.g. Software Developer">
+                        </div>
+
+                        <div class="profile-form-group">
+                            <label for="experienceLevel">Experience Level</label>
+                            <select id="experienceLevel" class="form-select">
+                                <option value="Fresher">Fresher</option>
+                                <option value="Internship">Seeking Internship</option>
+                                <option value="Entry Level">Entry Level</option>
+                                <option value="Experienced">Experienced</option>
+                            </select>
+                        </div>
+
+                        <div class="profile-form-group">
+                            <label for="preferredDomain">Preferred Domain</label>
+                            <select id="preferredDomain" class="form-select">
+                                <option value="">Select Domain</option>
+                                <option value="Web Development">Web Development</option>
+                                <option value="Software Development">Software Development</option>
+                                <option value="Cloud Computing">Cloud Computing</option>
+                                <option value="Artificial Intelligence">Artificial Intelligence</option>
+                                <option value="Data Science">Data Science</option>
+                                <option value="Cybersecurity">Cybersecurity</option>
+                                <option value="Mobile Development">Mobile Development</option>
+                                <option value="Other">Other</option>
+                            </select>
+                        </div>
+
+                        <div class="profile-form-group">
+                            <label for="preferredCompany">Preferred Company</label>
+                            <input type="text" id="preferredCompany" class="form-control"
+                                   placeholder="e.g. Infosys, TCS, Microsoft">
+                        </div>
+
+                    </div>
+
+                    <div class="profile-form-group profile-bio-group">
+                        <label for="careerSkills">Skills I Want to Learn</label>
+                        <textarea id="careerSkills" class="form-control" rows="3"
+                                  placeholder="e.g. Python, DSA, AWS, React, SQL"></textarea>
+                        <small>Separate skills using commas.</small>
+                    </div>
+
+                    <div id="careerMessage" class="profile-message"></div>
+
+                    <button type="submit" class="btn profile-save-btn">
+                        <i class="bi bi-check2-circle"></i>
+                        Save Career Preferences
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!-- SETTINGS -->
+            <div class="profile-section-card">
+
+                <div class="profile-section-header">
+                    <div>
+                        <h5><i class="bi bi-gear"></i> Account Settings</h5>
+                        <p>Manage your basic application preferences.</p>
+                    </div>
+                </div>
+
+                <div class="profile-setting-row">
+
+                    <div class="profile-setting-details">
+                        <h6>Study Reminder Preference</h6>
+                        <p>Choose whether you want to keep a study reminder preference.</p>
+                    </div>
+
+                    <div class="profile-setting-control">
+                        <select id="reminderPreference" class="form-select">
+                            <option value="Disabled">Disabled</option>
+                            <option value="Morning">Morning</option>
+                            <option value="Afternoon">Afternoon</option>
+                            <option value="Evening">Evening</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="profile-setting-row">
+
+                    <div class="profile-setting-details">
+                        <h6>Preferred Learning Style</h6>
+                        <p>Choose your preferred way to learn new concepts.</p>
+                    </div>
+
+                    <div class="profile-setting-control">
+                        <select id="learningStyle" class="form-select">
+                            <option value="Video">Video Learning</option>
+                            <option value="Reading">Reading</option>
+                            <option value="Practice">Hands-on Practice</option>
+                            <option value="Mixed">Mixed Learning</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div id="settingsMessage" class="profile-message"></div>
+
+                <button id="saveSettingsButton" class="btn profile-save-btn">
+                    <i class="bi bi-check2-circle"></i>
+                    Save Settings
+                </button>
+
+            </div>
+
+            <!-- DATA INFORMATION -->
+            <div class="profile-data-card">
+
+                <div class="profile-data-icon">
+                    <i class="bi bi-shield-check"></i>
+                </div>
+
+                <div>
+                    <h5>Your Data</h5>
+                    <p>
+                        This prototype saves profile and preference information
+                        in your browser. Backend database integration will be
+                        added in a later development stage.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="js/profile.js"></script>
+</body>
+</html>

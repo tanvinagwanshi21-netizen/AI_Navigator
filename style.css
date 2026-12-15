@@ -1,0 +1,601 @@
+
+/* ==========================
+   GLOBAL VARIABLES
+========================== */
+
+:root {
+
+    --bordeaux: #6C151E;
+
+    --deep-green: #0F3D3A;
+
+    --cream: #F5DABF;
+
+    --background: #F5F7F6;
+
+    --text: #182321;
+
+    --muted: #687571;
+
+}
+
+
+/* ==========================
+   GENERAL
+========================== */
+
+body {
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    color: var(--text);
+
+    background: white;
+
+    margin: 0;
+
+}
+
+.brand-highlight {
+
+    color: var(--bordeaux);
+
+}
+
+.btn-brand {
+
+    background: var(--bordeaux);
+
+    color: white;
+
+    border: none;
+
+    font-weight: 600;
+
+    padding: 12px 22px;
+
+    border-radius: 10px;
+
+}
+
+.btn-brand:hover {
+
+    background: #501017;
+
+    color: white;
+
+}
+
+
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero-section {
+
+    background: linear-gradient(
+        135deg,
+        #F8F5EF,
+        #F0F6F3
+    );
+
+    padding: 80px 0;
+
+}
+
+.tagline {
+
+    color: var(--deep-green);
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 2px;
+
+}
+
+.hero-title {
+
+    font-size: 55px;
+
+    font-weight: 800;
+
+    line-height: 1.15;
+
+}
+
+.hero-title span {
+
+    display: block;
+
+    color: var(--bordeaux);
+
+}
+
+.hero-description {
+
+    font-size: 18px;
+
+    color: var(--muted);
+
+    line-height: 1.7;
+
+}
+
+.hero-points {
+
+    display: flex;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+    color: var(--deep-green);
+
+    font-weight: 600;
+
+}
+
+
+/* ==========================
+   PREVIEW CARD
+========================== */
+
+.preview-card {
+
+    background: white;
+
+    padding: 30px;
+
+    border-radius: 20px;
+
+    border: 1px solid #E5EBE7;
+
+    box-shadow: 0 10px 35px
+    rgba(15, 61, 58, 0.08);
+
+}
+
+.progress {
+
+    height: 10px;
+
+    background: #E8EEEB;
+
+}
+
+.progress-bar {
+
+    background: var(--deep-green);
+
+}
+
+.mini-card {
+
+    background: var(--background);
+
+    padding: 20px;
+
+    border-radius: 12px;
+
+}
+
+.mini-card h3 {
+
+    font-size: 30px;
+
+    font-weight: bold;
+
+    margin-top: 10px;
+
+}
+
+.task-preview div {
+
+    padding: 15px 0;
+
+    border-bottom: 1px solid #eee;
+
+}
+
+.task-preview span {
+
+    float: right;
+
+    color: var(--muted);
+
+    font-size: 13px;
+
+}
+
+
+/* ==========================
+   FEATURES
+========================== */
+
+.features-section {
+
+    padding: 80px 0;
+
+}
+
+.section-title {
+
+    font-size: 35px;
+
+    font-weight: 800;
+
+}
+
+.feature-card {
+
+    height: 100%;
+
+    padding: 30px;
+
+    background: white;
+
+    border: 1px solid #E5EBE7;
+
+    border-radius: 18px;
+
+    transition: 0.3s;
+
+}
+
+.feature-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 25px
+    rgba(15, 61, 58, 0.08);
+
+}
+
+.feature-icon {
+
+    font-size: 35px;
+
+    margin-bottom: 20px;
+
+}
+
+.feature-card p {
+
+    color: var(--muted);
+
+    line-height: 1.7;
+
+}
+
+
+/* ==========================
+   HOW IT WORKS
+========================== */
+
+.how-section {
+
+    background: var(--background);
+
+    padding: 80px 0;
+
+}
+
+.step-card {
+
+    background: white;
+
+    border: 1px solid #E5EBE7;
+
+    padding: 30px;
+
+    border-radius: 18px;
+
+    height: 100%;
+
+}
+
+.step-card h3 {
+
+    color: var(--bordeaux);
+
+    font-size: 30px;
+
+    font-weight: bold;
+
+}
+
+.step-card p {
+
+    color: var(--muted);
+
+}
+
+
+/* ==========================
+   FOOTER
+========================== */
+
+.footer {
+
+    padding: 30px 0;
+
+    border-top: 1px solid #eee;
+
+}
+
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media (max-width: 768px) {
+
+    .hero-title {
+
+        font-size: 38px;
+
+    }
+
+    .hero-section {
+
+        padding: 50px 0;
+
+    }
+
+    .section-title {
+
+        font-size: 28px;
+
+    }
+
+}
+
+
+/* =========================
+   REGISTER PAGE
+========================= */
+
+.register-body {
+
+    background: #F5DABF;
+
+    min-height: 100vh;
+
+}
+
+.register-container {
+
+    min-height: 100vh;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+}
+
+
+/* LEFT SIDE */
+
+.register-info {
+
+    background: #0F3D3A;
+
+    color: white;
+
+    width: 40%;
+
+    padding: 60px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+}
+
+.brand-link {
+
+    font-size: 24px;
+
+    font-weight: bold;
+
+    color: white;
+
+    text-decoration: none;
+
+    position: absolute;
+
+    top: 40px;
+
+}
+
+.brand-link span {
+
+    color: #F5DABF;
+
+}
+
+.register-info h1 {
+
+    font-size: 48px;
+
+    font-weight: bold;
+
+    margin-bottom: 20px;
+
+}
+
+.register-info p {
+
+    color: #D9E7E2;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+}
+
+.benefits {
+
+    margin-top: 30px;
+
+}
+
+.benefits div {
+
+    margin-bottom: 15px;
+
+    font-size: 16px;
+
+}
+
+
+/* RIGHT SIDE */
+
+.register-form-section {
+
+    width: 60%;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    padding: 40px;
+
+}
+
+.form-card {
+
+    width: 100%;
+
+    max-width: 500px;
+
+    background: white;
+
+    padding: 40px;
+
+    border-radius: 20px;
+
+    box-shadow: 0 10px 40px
+    rgba(15, 61, 58, 0.08);
+
+}
+
+.form-card h2 {
+
+    font-weight: bold;
+
+    color: #0F3D3A;
+
+}
+
+.form-label {
+
+    font-weight: 600;
+
+}
+
+.form-control {
+
+    padding: 12px;
+
+    border-radius: 10px;
+
+}
+
+.form-control:focus {
+
+    border-color: #0F3D3A;
+
+    box-shadow: 0 0 0 0.2rem
+    rgba(15, 61, 58, 0.12);
+
+}
+
+
+/* BUTTON */
+
+.btn-register {
+
+    background: #6C151E;
+
+    color: white;
+
+    padding: 13px;
+
+    border-radius: 10px;
+
+    font-weight: bold;
+
+}
+
+.btn-register:hover {
+
+    background: #501017;
+
+    color: white;
+
+}
+
+
+/* LOGIN LINK */
+
+.login-link {
+
+    text-align: center;
+
+}
+
+.login-link a {
+
+    color: #6C151E;
+
+    font-weight: bold;
+
+    text-decoration: none;
+
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .register-info {
+
+        width: 100%;
+
+        padding: 80px 30px 40px;
+
+    }
+
+    .register-info h1 {
+
+        font-size: 35px;
+
+    }
+
+    .register-form-section {
+
+        width: 100%;
+
+        padding: 25px;
+
+    }
+
+}
+
+@media (max-width: 500px) {
+
+    .form-card {
+
+        padding: 25px;
+
+    }
+
+}

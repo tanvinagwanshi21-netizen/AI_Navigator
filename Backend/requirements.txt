@@ -1,0 +1,6 @@
+
+Flask
+Flask-CORS
+Flask-SQLAlchemy
+python -m pip install Flask-SQLAlchemypsycopg2-binary
+python-dotenv

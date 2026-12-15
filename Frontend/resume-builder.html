@@ -1,0 +1,489 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Builder | AI Career Navigator</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="resume-builder-body">
+
+    <div class="resume-layout">
+
+        <!-- SIDEBAR -->
+        <aside class="resume-sidebar" id="sidebar">
+
+            <div class="resume-brand">
+                <div class="resume-brand-icon">
+                    <i class="bi bi-compass"></i>
+                </div>
+                <div>
+                    <h5>Career Navigator</h5>
+                    <small>Student Workspace</small>
+                </div>
+            </div>
+
+            <div class="resume-sidebar-label">WORKSPACE</div>
+
+            <nav class="resume-nav">
+
+                <a href="dashboard.html" class="resume-nav-link">
+                    <i class="bi bi-grid"></i>
+                    <span>Dashboard</span>
+                </a>
+
+                <a href="roadmap.html" class="resume-nav-link">
+                    <i class="bi bi-signpost-2"></i>
+                    <span>Career Roadmap</span>
+                </a>
+
+                <a href="job-analyzer.html" class="resume-nav-link">
+                    <i class="bi bi-search"></i>
+                    <span>Job Analyzer</span>
+                </a>
+
+                <a href="resume-builder.html" class="resume-nav-link active">
+                    <i class="bi bi-file-earmark-person"></i>
+                    <span>Resume Builder</span>
+                </a>
+
+                <a href="dsa-tracker.html" class="resume-nav-link">
+                    <i class="bi bi-code-slash"></i>
+                    <span>DSA Tracker</span>
+                </a>
+
+                <a href="subject-tracker.html" class="resume-nav-link">
+                    <i class="bi bi-book"></i>
+                    <span>Subject Tracker</span>
+                </a>
+
+                <a href="interview-prep.html" class="resume-nav-link">
+                    <i class="bi bi-person-video3"></i>
+                    <span>Interview Prep</span>
+                </a>
+
+                <a href="ai-assistant.html" class="resume-nav-link">
+                    <i class="bi bi-stars"></i>
+                    <span>AI Assistant</span>
+                </a>
+
+            </nav>
+
+            <div class="resume-sidebar-bottom">
+                <a href="profile.html" class="resume-nav-link">
+                    <i class="bi bi-gear"></i>
+                    <span>Settings</span>
+                </a>
+
+                <button class="resume-logout-button" id="logoutButton">
+                    <i class="bi bi-box-arrow-left"></i>
+                    <span>Logout</span>
+                </button>
+            </div>
+
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="resume-main">
+
+            <!-- TOP BAR -->
+            <header class="resume-topbar">
+
+                <button class="resume-menu-toggle" id="sidebarToggle">
+                    <i class="bi bi-list"></i>
+                </button>
+
+                <div class="resume-topbar-title">
+                    <h6>Resume Builder</h6>
+                    <p>Create your professional profile</p>
+                </div>
+
+                <div class="resume-topbar-user">
+                    <div class="resume-user-avatar">
+                        <i class="bi bi-person"></i>
+                    </div>
+
+                    <div>
+                        <span id="userName">Student</span>
+                        <small>Career Explorer</small>
+                    </div>
+                </div>
+
+            </header>
+
+            <!-- CONTENT -->
+            <section class="resume-content">
+
+                <div class="resume-page-heading">
+                    <div>
+                        <span class="resume-eyebrow">CAREER TOOL</span>
+                        <h1>Build your professional resume</h1>
+                        <p>Showcase your skills, education, projects and achievements.</p>
+                    </div>
+                </div>
+
+                <!-- INTRO CARD -->
+                <div class="resume-intro-card">
+
+                    <div class="resume-intro-icon">
+                        <i class="bi bi-file-earmark-check"></i>
+                    </div>
+
+                    <div>
+                        <h3>Your career story starts here</h3>
+                        <p>
+                            Fill in your details below. Your information will be
+                            transformed into a clean, professional resume preview.
+                        </p>
+                    </div>
+
+                </div>
+
+                <div class="resume-builder-grid">
+
+                    <!-- FORM -->
+                    <div class="resume-form-column">
+
+                        <form id="resumeForm">
+
+                            <!-- PERSONAL DETAILS -->
+                            <div class="resume-form-card">
+
+                                <div class="resume-section-heading">
+                                    <div class="resume-section-icon">
+                                        <i class="bi bi-person-vcard"></i>
+                                    </div>
+                                    <div>
+                                        <h3>Personal Information</h3>
+                                        <p>Basic details and contact information</p>
+                                    </div>
+                                </div>
+
+                                <div class="row g-3">
+
+                                    <div class="col-md-6">
+                                        <label class="form-label">Full Name</label>
+                                        <input type="text" class="form-control"
+                                            id="resumeFullName" placeholder="Enter your full name" required>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label class="form-label">Professional Title</label>
+                                        <input type="text" class="form-control"
+                                            id="resumeTitle" placeholder="e.g. Software Developer">
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label class="form-label">Email Address</label>
+                                        <input type="email" class="form-control"
+                                            id="resumeEmail" placeholder="your@email.com" required>
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label class="form-label">Phone Number</label>
+                                        <input type="tel" class="form-control"
+                                            id="resumePhone" placeholder="Enter phone number">
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label class="form-label">LinkedIn Profile</label>
+                                        <input type="text" class="form-control"
+                                            id="resumeLinkedIn" placeholder="LinkedIn URL">
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label class="form-label">GitHub Profile</label>
+                                        <input type="text" class="form-control"
+                                            id="resumeGitHub" placeholder="GitHub URL">
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label class="form-label">Location</label>
+                                        <input type="text" class="form-control"
+                                            id="resumeLocation" placeholder="City, State">
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label class="form-label">Professional Summary</label>
+                                        <textarea class="form-control" id="resumeSummary"
+                                            rows="4" placeholder="Write a short professional summary..."></textarea>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- EDUCATION -->
+                            <div class="resume-form-card">
+
+                                <div class="resume-section-heading">
+                                    <div class="resume-section-icon">
+                                        <i class="bi bi-mortarboard"></i>
+                                    </div>
+                                    <div>
+                                        <h3>Education</h3>
+                                        <p>Your academic background</p>
+                                    </div>
+                                </div>
+
+                                <div class="row g-3">
+
+                                    <div class="col-12">
+                                        <label class="form-label">Degree / Course</label>
+                                        <input type="text" class="form-control"
+                                            id="resumeDegree" placeholder="e.g. Master of Computer Applications">
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label class="form-label">College / University</label>
+                                        <input type="text" class="form-control"
+                                            id="resumeCollege" placeholder="College name">
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label class="form-label">Graduation Year</label>
+                                        <input type="text" class="form-control"
+                                            id="resumeGraduation" placeholder="e.g. 2027">
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label class="form-label">CGPA / Percentage</label>
+                                        <input type="text" class="form-control"
+                                            id="resumeCGPA" placeholder="e.g. 9.0 CGPA">
+                                    </div>
+
+                                    <div class="col-md-6">
+                                        <label class="form-label">Previous Qualification</label>
+                                        <input type="text" class="form-control"
+                                            id="resumePreviousDegree" placeholder="e.g. B.Sc Computer Science">
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- SKILLS -->
+                            <div class="resume-form-card">
+
+                                <div class="resume-section-heading">
+                                    <div class="resume-section-icon">
+                                        <i class="bi bi-lightning-charge"></i>
+                                    </div>
+                                    <div>
+                                        <h3>Technical Skills</h3>
+                                        <p>List your technical and professional skills</p>
+                                    </div>
+                                </div>
+
+                                <label class="form-label">Skills</label>
+
+                                <textarea class="form-control" id="resumeSkills"
+                                    rows="3" placeholder="Python, Java, SQL, HTML, CSS, JavaScript"></textarea>
+
+                                <small class="resume-field-hint">
+                                    Separate skills using commas.
+                                </small>
+
+                            </div>
+
+                            <!-- PROJECTS -->
+                            <div class="resume-form-card">
+
+                                <div class="resume-section-heading">
+                                    <div class="resume-section-icon">
+                                        <i class="bi bi-code-square"></i>
+                                    </div>
+                                    <div>
+                                        <h3>Projects</h3>
+                                        <p>Describe a project you have built</p>
+                                    </div>
+                                </div>
+
+                                <div class="row g-3">
+
+                                    <div class="col-12">
+                                        <label class="form-label">Project Name</label>
+                                        <input type="text" class="form-control"
+                                            id="resumeProjectName" placeholder="Project name">
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label class="form-label">Project Description</label>
+                                        <textarea class="form-control" id="resumeProjectDescription"
+                                            rows="4" placeholder="Explain the project, its purpose and features..."></textarea>
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label class="form-label">Technologies Used</label>
+                                        <input type="text" class="form-control"
+                                            id="resumeProjectTech" placeholder="Python, Flask, PostgreSQL">
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- EXPERIENCE -->
+                            <div class="resume-form-card">
+
+                                <div class="resume-section-heading">
+                                    <div class="resume-section-icon">
+                                        <i class="bi bi-briefcase"></i>
+                                    </div>
+                                    <div>
+                                        <h3>Experience & Activities</h3>
+                                        <p>Internships, volunteering or other experience</p>
+                                    </div>
+                                </div>
+
+                                <div class="row g-3">
+
+                                    <div class="col-12">
+                                        <label class="form-label">Role / Position</label>
+                                        <input type="text" class="form-control"
+                                            id="resumeExperienceTitle" placeholder="e.g. NSS Volunteer">
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label class="form-label">Organization</label>
+                                        <input type="text" class="form-control"
+                                            id="resumeExperienceOrganization" placeholder="Organization name">
+                                    </div>
+
+                                    <div class="col-12">
+                                        <label class="form-label">Description</label>
+                                        <textarea class="form-control" id="resumeExperienceDescription"
+                                            rows="3" placeholder="Describe your responsibilities and achievements..."></textarea>
+                                    </div>
+
+                                </div>
+
+                            </div>
+
+                            <!-- CERTIFICATIONS -->
+                            <div class="resume-form-card">
+
+                                <div class="resume-section-heading">
+                                    <div class="resume-section-icon">
+                                        <i class="bi bi-award"></i>
+                                    </div>
+                                    <div>
+                                        <h3>Certifications & Achievements</h3>
+                                        <p>Courses, certificates and achievements</p>
+                                    </div>
+                                </div>
+
+                                <textarea class="form-control" id="resumeCertificates"
+                                    rows="3" placeholder="List your certifications and achievements..."></textarea>
+
+                            </div>
+
+                            <!-- BUTTONS -->
+                            <div class="resume-form-actions">
+
+                                <button type="button" class="resume-clear-button" id="clearResume">
+                                    <i class="bi bi-arrow-counterclockwise"></i>
+                                    Clear Form
+                                </button>
+
+                                <button type="submit" class="resume-generate-button">
+                                    <i class="bi bi-file-earmark-check"></i>
+                                    Generate Resume
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                    <!-- PREVIEW INFO -->
+                    <aside class="resume-preview-info">
+
+                        <div class="resume-preview-info-card">
+
+                            <div class="resume-preview-info-icon">
+                                <i class="bi bi-eye"></i>
+                            </div>
+
+                            <h3>Resume Preview</h3>
+
+                            <p>
+                                Fill out the form and click
+                                <strong>Generate Resume</strong> to view
+                                your formatted resume.
+                            </p>
+
+                            <div class="resume-preview-benefits">
+
+                                <div>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    <span>Professional formatting</span>
+                                </div>
+
+                                <div>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    <span>Structured sections</span>
+                                </div>
+
+                                <div>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    <span>Print-ready layout</span>
+                                </div>
+
+                                <div>
+                                    <i class="bi bi-check-circle-fill"></i>
+                                    <span>Easy to update</span>
+                                </div>
+
+                            </div>
+
+                        </div>
+
+                        <div class="resume-tip-card">
+                            <i class="bi bi-lightbulb"></i>
+                            <h4>Resume tip</h4>
+                            <p>
+                                Focus on achievements, project outcomes,
+                                relevant skills and practical experience.
+                                Use clear and simple language.
+                            </p>
+                        </div>
+
+                    </aside>
+
+                </div>
+
+                <!-- GENERATED RESUME -->
+                <section id="generatedResumeSection" class="generated-resume-section">
+
+                    <div class="generated-resume-toolbar">
+                        <div>
+                            <h2>Resume Preview</h2>
+                            <p>Your generated professional resume</p>
+                        </div>
+
+                        <button type="button" class="resume-print-button" id="printResume">
+                            <i class="bi bi-printer"></i>
+                            Print / Save PDF
+                        </button>
+                    </div>
+
+                    <div id="resumePreview" class="resume-paper"></div>
+
+                </section>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <script src="js/resume-builder.js"></script>
+
+</body>
+</html>
